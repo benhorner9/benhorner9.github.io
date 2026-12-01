@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrainSmart Gym, Shadingfield</title>
+<meta name="description" content="Personal training, boxing and small-group Hyrox-style coaching with Ben Horner at TrainSmart Gym, a private studio in Shadingfield, Suffolk. Online coaching too. Ask for prices in 30 seconds.">
+<meta property="og:title" content="TrainSmart Gym, Shadingfield">
+<meta property="og:description" content="Personal training, boxing and small-group coaching with Ben Horner. Ask for prices in 30 seconds.">
+<meta name="theme-color" content="#0c0c0c">
+<meta property="og:image" content="img/studio.webp">
+<link rel="preload" as="image" href="img/studio.webp">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ExerciseGym","name":"TrainSmart Gym","description":"Personal training, boxing, small-group Hyrox-style training and online coaching with Ben Horner.","telephone":"+447733242630","address":{"@type":"PostalAddress","addressLocality":"Shadingfield","addressRegion":"Suffolk","addressCountry":"GB"},"sameAs":["https://www.instagram.com/trainsmartgym/"]}</script>
+<style>
+/* VOICE: a coach talking straight: short lines, no fluff, one ask (send the form).
+   IDEA: the gym's own look: black studio, orange bags and signage, chalk-white lettering.
+   PICTURE: the enquiry form itself, in the first screen; later a phone showing the client app.
+   COLOUR and TYPE: black ground edge to edge, chalk text, one orange; Big Shoulders Display + Hanken Grotesk (shared with the app).
+   LAYOUT: bar, hero (pitch left, form right), coaching cards, 3 steps, app, Ben, final ask, footer; mobile adds a bottom bar. */
+:root{color-scheme:dark;--bg:#0c0c0c;--band:#151515;--card:#1c1c1c;--line:#2e2e2e;--ink:#f3f1ec;--mute:#a9a6a0;--or:#f25c1f;--or2:#ff7a3d;--ok:#5dd39e;--bad:#ff6b6b}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:.005em}
+h1{font-size:clamp(44px,6.4vw,76px)}
+h2{font-size:clamp(34px,4.2vw,50px)}
+h3{font-size:26px}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(44px,6vw,88px) max(5vw,18px)}
+.alt{background:var(--band)}
+.lead{color:var(--mute);font-size:18px;max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;border:0;font:700 16px "Hanken Grotesk",sans-serif;text-decoration:none;cursor:pointer;background:var(--or);color:#fff;transition:background .15s}
+.btn:hover{background:var(--or2)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--mute)}
+:focus-visible{outline:3px solid var(--or2);outline-offset:2px}
+
+/* bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(12,12,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid #222}
+.bar .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 26px "Big Shoulders Display",sans-serif;letter-spacing:.01em}
+.logo img{width:34px;height:34px;border-radius:8px}
+.logo b{color:var(--or)}
+.nav{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+.nav a{text-decoration:none;color:var(--mute)}.nav a:hover{color:var(--ink)}
+.bar .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:860px){.nav{display:none}.bar .btn{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(90deg,rgba(12,12,12,.9) 0%,rgba(12,12,12,.62) 42%,rgba(12,12,12,.25) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(12,12,12,0) 22%),url(img/studio.webp) center 40%/cover no-repeat var(--bg)}
+@media(max-width:900px){.hero{background:linear-gradient(rgba(12,12,12,.45),rgba(12,12,12,.85) 60%,var(--bg) 100%),url(img/studio.webp) 70% 0%/auto 560px no-repeat var(--bg)}}
+.hero .lead{color:#cfcac2}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:start}
+.hero h1{text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.hero .lead{margin-top:18px}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.ticks svg{flex:none;margin-top:3px}
+.direct{margin-top:28px;color:var(--mute);font-size:15px}
+.direct a{color:var(--ink);font-weight:700}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* form */
+.formcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,30px);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.formcard h2{font-size:clamp(30px,3.4vw,40px)}
+.formcard .sub{color:var(--mute);margin:6px 0 18px;font-size:15px}
+.f{display:grid;gap:16px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media(max-width:520px){.row2{grid-template-columns:minmax(0,1fr)}}
+label.t{display:grid;gap:6px;font-weight:600;font-size:15px}
+.req{color:var(--or2)}
+.opt{color:var(--mute);font-weight:500}
+input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;min-height:48px;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:#111;color:var(--ink);font:16px "Hanken Grotesk",sans-serif}
+textarea{min-height:84px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--or)}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+legend{font-weight:600;font-size:15px;padding:0;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:42px;padding:0 15px;border-radius:999px;border:1.5px solid var(--line);font-size:15px;font-weight:500;background:#111;transition:.12s}
+.chip input:checked+span{background:var(--or);border-color:var(--or);color:#fff;font-weight:600}
+.chip input:focus-visible+span{outline:3px solid var(--or2);outline-offset:2px}
+.chip:hover span{border-color:var(--mute)}
+.err{color:var(--bad);font-size:14px;min-height:0}
+.err:empty{display:none}
+.bad input[type=text],.bad input[type=tel]{border-color:var(--bad)}
+.bad .chip span{border-color:#6b2b2b}
+.small{font-size:13.5px;color:var(--mute)}
+.done{display:none;text-align:left}
+.done h2{color:var(--ink)}
+.done p{margin-top:10px;color:var(--mute)}
+.sent .f,.sent .head{display:none}.sent .done{display:block}
+
+/* coaching */
+.head2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.card .ic{width:46px;height:46px;border-radius:12px;background:rgba(242,92,31,.14);display:grid;place-items:center}
+.card p{color:var(--mute);font-size:15.5px}
+.card .when{color:var(--ink);font-weight:600;font-size:14.5px}
+.card .btn{margin-top:auto;min-height:44px;font-size:15px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s;margin-top:30px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{border-top:3px solid var(--or);padding-top:18px}
+.step b{display:block;font:800 22px "Big Shoulders Display",sans-serif;color:var(--or);margin-bottom:6px}
+.step h3{font-size:24px;margin-bottom:6px}
+.step p{color:var(--mute)}
+
+/* app */
+.app .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,6vw,80px);align-items:center}
+@media(max-width:860px){.app .wrap{grid-template-columns:minmax(0,1fr)}}
+.feat{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px}
+@media(max-width:480px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat li{display:grid;gap:2px}
+.feat b{font-weight:700}
+.feat span{color:var(--mute);font-size:15px}
+.phone{justify-self:center;width:min(300px,100%);aspect-ratio:9/18.5;border-radius:42px;background:#050505;border:9px solid #262626;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 1px #3a3a3a;padding:20px 16px;display:flex;flex-direction:column;gap:10px;font-size:13.5px;background:linear-gradient(#0d1b24,#0b151c)}
+.phone .ey{color:#8fa4ad;font-size:12px;font-weight:600}
+.phone .pt{font:800 26px "Big Shoulders Display",sans-serif;color:#eef1ea;line-height:1}
+.ex{background:#14262f;border:1px solid #274350;border-radius:12px;padding:10px 12px;display:flex;justify-content:space-between;gap:8px;color:#eef1ea}
+.ex small{display:block;color:#8fa4ad;font-size:12px}
+.ex .kg{font-weight:700;white-space:nowrap;align-self:center}
+.ex.pb{border-color:#f3c13a}.ex.pb .kg{color:#f3c13a}
+.phone .go{margin-top:auto;background:#f3c13a;color:#0d1b24;border-radius:12px;text-align:center;font-weight:700;padding:12px}
+.cap{text-align:center;color:var(--mute);font-size:13px;margin-top:10px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.gal figure{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:#1a1a1a}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-weight:600;font-size:15px}
+@media(max-width:860px){.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * max(5vw,18px));padding-inline:max(5vw,18px);scrollbar-width:none}.gal::-webkit-scrollbar{display:none}.gal figure{flex:0 0 68%;scroll-snap-align:start}}
+@media(max-width:480px){.gal figure{flex-basis:78%}}
+
+/* about */
+.about .ph{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:4/5;max-width:420px}
+.about .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.about h2{margin-bottom:18px}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,70px);align-items:center}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.about p{color:var(--mute);font-size:17.5px;max-width:62ch}
+.about p+p{margin-top:14px}
+.about p b{color:var(--ink)}
+
+/* final */
+.final{background:var(--or);color:#fff;text-align:center}
+.final h2{color:#fff}
+.final p{margin:12px auto 26px;max-width:52ch;font-size:18px}
+.final .btn{background:#0c0c0c}.final .btn:hover{background:#222}
+.final .btn.ghost{background:transparent;border-color:rgba(255,255,255,.7);color:#fff}
+.final .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+footer{padding:34px max(5vw,18px) 110px;color:var(--mute);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+footer a{color:var(--ink)}
+
+/* mobile action bar */
+.mbar{display:none}
+@media(max-width:700px){.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(12,12,12,.95);border-top:1px solid #262626}.mbar .btn{min-height:46px;font-size:15px;padding:0 10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="wrap">
+  <a class="logo" href="#top" aria-label="TrainSmart Gym home"><img src="data:image/png;base64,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" alt=""><span>Train<b>Smart</b></span></a>
+  <nav class="nav" aria-label="Sections"><a href="#coaching">Coaching</a><a href="#studio">Studio</a><a href="#how">How it works</a><a href="#app">The app</a><a href="#ben">About Ben</a></nav>
+  <a class="btn" href="#enquire">Get prices</a>
+</div></header>
+
+<main id="top">
+<section class="band hero"><div class="wrap">
+  <div>
+    <h1>Personal training &amp; boxing in Shadingfield</h1>
+    <p class="lead">Private studio coaching with Ben Horner: 1-1, semi-private, small-group Hyrox-style sessions or online. Tell me what you're after and I'll send you prices and the best option for you.</p>
+    <ul class="ticks">
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#f25c1f"/><path d="M5.5 10.3l3 3 6-6.3" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>10+ years coaching strength and boxing</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#f25c1f"/><path d="M5.5 10.3l3 3 6-6.3" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Private training studio in Shadingfield, Suffolk</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#f25c1f"/><path d="M5.5 10.3l3 3 6-6.3" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Your plan, logs and progress in the TrainSmart app</li>
+    </ul>
+    <p class="direct">Rather message? WhatsApp or call <a href="https://wa.me/447733242630">07733 242630</a></p>
+  </div>
+
+  <div class="formcard" id="enquire">
+    <div class="head">
+      <h2>Get prices &amp; info</h2>
+      <p class="sub">Takes 30 seconds. I'll WhatsApp you back, no hard sell.</p>
+    </div>
+    <form class="f" id="form" novalidate>
+      <div class="row2">
+        <label class="t" id="w-name">Your name <input type="text" id="name" name="name" autocomplete="name" required><span class="err"></span></label>
+        <label class="t" id="w-mob">Mobile <input type="tel" id="mob" name="mob" autocomplete="tel" inputmode="tel" required><span class="err"></span></label>
+      </div>
+      <label class="t"><span>Email <span class="opt">(optional)</span></span><input type="email" id="email" name="email" autocomplete="email"></label>
+      <fieldset id="w-what"><legend>What would you like? <span class="req">*</span></legend>
+        <div class="chips" id="what"></div><span class="err"></span></fieldset>
+      <fieldset id="w-goal"><legend>What are you looking to achieve? <span class="opt">Tick any</span></legend>
+        <div class="chips" id="goal"></div><span class="err"></span></fieldset>
+      <fieldset id="w-type"><legend>Which coaching interests you? <span class="opt">Tick any</span></legend>
+        <div class="chips" id="type"></div><span class="err"></span></fieldset>
+      <label class="t"><span>How did you hear about TrainSmart? <span class="opt">(optional)</span></span>
+        <select id="heard"><option value="">Choose one</option></select></label>
+      <label class="t"><span>Anything else I should know? <span class="opt">(optional)</span></span><textarea id="note" rows="3"></textarea></label>
+      <button class="btn" type="submit" id="go">Send my enquiry</button>
+      <p class="err" id="formerr" role="alert"></p>
+    </form>
+    <div class="done" role="status" aria-live="polite">
+      <h2 id="donet">Thanks, got it.</h2>
+      <p id="donep">I'll WhatsApp you shortly with prices and options. Speak soon, Ben.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="coaching"><div class="wrap">
+  <div class="head2"><h2>Ways to train with me</h2><p class="lead">Not sure which fits? Pick "Not sure yet" on the form and I'll point you to the right one.</p></div>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band" id="studio"><div class="wrap">
+  <div class="head2"><h2>Inside the studio</h2><p class="lead">Racks, bags, bikes, a rower and ski erg, and plenty of room to move.</p></div>
+  <div class="gal">
+    <figure><img src="img/boxing.webp" alt="Heavy bags, speed ball and barbell at TrainSmart Gym" loading="lazy" width="960" height="1200"><figcaption>Boxing</figcaption></figure>
+    <figure><img src="img/rack.webp" alt="Power rack with barbell and bumper plates" loading="lazy" width="960" height="1200"><figcaption>Strength</figcaption></figure>
+    <figure><img src="img/engine.webp" alt="Air bike and ski erg with boxing gloves" loading="lazy" width="960" height="1200"><figcaption>Conditioning</figcaption></figure>
+    <figure><img src="img/bike.webp" alt="Air bike in front of an orange heavy bag" loading="lazy" width="960" height="1200"><figcaption>Bags &amp; bikes</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band alt" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><b>Step 1</b><h3>Send the form</h3><p>Name, number and what you're after. 30 seconds.</p></div>
+    <div class="step"><b>Step 2</b><h3>Get your prices</h3><p>I'll WhatsApp you prices and the option I'd recommend for your goal.</p></div>
+    <div class="step"><b>Step 3</b><h3>Free first session</h3><p>Come to the studio, meet me and try a session before you commit.</p></div>
+  </div>
+</div></section>
+
+<section class="band app" id="app"><div class="wrap">
+  <div>
+    <h2>Every client gets the TrainSmart app</h2>
+    <p class="lead" style="margin-top:14px">Your programme lives on your phone, so you always know what you're doing and can see yourself getting better.</p>
+    <ul class="feat">
+      <li><b>Your plan</b><span>Every session set out, weights and reps included</span></li>
+      <li><b>Log as you go</b><span>Tick off sets; your weights move up as you get stronger</span></li>
+      <li><b>Personal bests</b><span>Every PB on every lift, kept for good</span></li>
+      <li><b>Progress charts</b><span>Bodyweight, steps and lifts over time</span></li>
+      <li><b>Meal plan</b><span>Simple meals that fit your goal</span></li>
+      <li><b>Coach feedback</b><span>I review what you log and adjust your plan</span></li>
+    </ul>
+  </div>
+  <div>
+    <div class="phone" aria-hidden="true">
+      <div class="ey">Today · Session 3 of 4</div>
+      <div class="pt">Lower body</div>
+      <div class="ex"><div>Back squat<small>4 × 6</small></div><div class="kg">72.5 kg</div></div>
+      <div class="ex pb"><div>Romanian deadlift<small>New PB · 3 × 8</small></div><div class="kg">80 kg</div></div>
+      <div class="ex"><div>Walking lunge<small>3 × 10 each leg</small></div><div class="kg">16 kg</div></div>
+      <div class="ex"><div>Sled push<small>4 × 20 m</small></div><div class="kg">+60 kg</div></div>
+      <div class="go">Session complete</div>
+    </div>
+    <p class="cap">Example screen</p>
+  </div>
+</div></section>
+
+<section class="band alt about" id="ben"><div class="wrap">
+  <figure class="ph"><img src="img/bag.webp" alt="Orange heavy bag hanging in the TrainSmart studio" loading="lazy" width="960" height="1200"></figure>
+  <div>
+    <h2>I'm Ben Horner</h2>
+    <p>I'm a strength and boxing coach and I run <b>TrainSmart Gym</b>, a private training studio in Shadingfield, Suffolk. I've been coaching for over ten years.</p>
+    <p>Whether you want to lose body fat, get stronger, learn to box or train for a Hyrox, you'll get a plan built for you and a coach who keeps you on it.</p>
+  </div>
+</div></section>
+
+<section class="band final"><div class="wrap">
+  <h2>Want to know prices?</h2>
+  <p>Send the quick form and I'll get back to you with prices and the best option for you.</p>
+  <div class="row"><a class="btn" href="#enquire">Get prices &amp; info</a><a class="btn ghost" href="https://wa.me/447733242630">WhatsApp 07733 242630</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b style="color:var(--ink)">TrainSmart Gym</b> · Shadingfield, Suffolk</div>
+  <div>Instagram <a href="https://www.instagram.com/trainsmartgym/">@trainsmartgym</a> · <a href="tel:+447733242630">07733 242630</a></div>
+</div></footer>
+
+<div class="mbar"><a class="btn" href="#enquire">Get prices</a><a class="btn ghost" href="https://wa.me/447733242630">WhatsApp</a></div>
+
+<script>
+{
+/* Google Form behind the enquiry (it feeds the Management Hub). Entry ids from the live form. */
+const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfrfQVGNxul8OookQ7nn1cpB63kT3vLOyaXFD1p7eca1IVLVw/';
+const E={name:834481765,mob:1727129691,email:751557713,what:1465766328,goal:1733107822,type:450765662,heard:942218098,note:617656808};
+const WHAT=['Prices and info','A free chat or consultation',"I'm ready to start"];
+const GOAL=['Lose body fat','Build muscle','Get stronger','Improve fitness','Hyrox / hybrid racing','Boxing','General health'];
+const TYPE=['1-1 coaching','Semi-private coaching','Small group (Hyrox-style)','Online coaching','Not sure yet'];
+const HEARD=['Instagram','TikTok','Facebook','Google','Friend or family','Existing client'];
+const CARDS=[
+  {t:'1-1 coaching',h:'1-1 personal training',p:'Just you and me at the studio. Strength, fat loss, fitness or boxing, coached rep by rep.',w:'Times to suit you',i:'<circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>'},
+  {t:'Semi-private coaching',h:'Semi-private',p:'Train alongside a friend or partner, still closely coached, at a lower cost each.',w:'Book together',i:'<circle cx="8" cy="8" r="3.4"/><circle cx="16.5" cy="8" r="3.4"/><path d="M1.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M12.5 14.4c1.1-.3 2.5-.4 4-.4 3.6 0 6 2.4 6 6"/>'},
+  {t:'Small group (Hyrox-style)',h:'Small group',p:'Hyrox-style strength and conditioning in a small group. Come once or twice a week.',w:'Tue & Thu, 6:30–7:30pm',i:'<path d="M3 12h3l2.5-6 4 12 2.5-6H21"/>'},
+  {t:'Online coaching',h:'Online coaching',p:'Your plan, check-ins and feedback through the app, wherever you train.',w:'Train anywhere',i:'<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/>'}
+];
+const $=s=>document.querySelector(s);
+const chips=(el,name,list,kind)=>{$(el).innerHTML=list.map((v,i)=>'<label class="chip"><input type="'+kind+'" name="'+name+'" value="'+v.replace(/"/g,'&quot;')+'" id="'+name+i+'"><span>'+v+'</span></label>').join('');};
+chips('#what','what',WHAT,'radio');chips('#goal','goal',GOAL,'checkbox');chips('#type','type',TYPE,'checkbox');
+$('#heard').insertAdjacentHTML('beforeend',HEARD.map(v=>'<option>'+v+'</option>').join(''));
+$('#cards').innerHTML=CARDS.map(c=>'<article class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f25c1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+c.i+'</svg></div><h3>'+c.h+'</h3><p>'+c.p+'</p><div class="when">'+c.w+'</div><button class="btn ghost" type="button" data-pick="'+c.t+'">Ask about '+c.h.toLowerCase()+'</button></article>').join('');
+
+/* "Ask about" buttons pre-fill the form and jump to it */
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-pick]');if(!b)return;
+  const r=[...document.querySelectorAll('input[name=type]')].find(x=>x.value===b.dataset.pick);if(r){r.checked=true;const ns=[...document.querySelectorAll('input[name=type]')].find(x=>x.value==='Not sure yet');if(ns)ns.checked=false;}
+  if(!document.querySelector('input[name=what]:checked'))$('#what0').checked=true;
+  $('#enquire').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+  setTimeout(()=>$('#name').focus({preventScroll:true}),450);
+});
+
+const val=n=>[...document.querySelectorAll('input[name='+n+']:checked')].map(x=>x.value);
+const setErr=(id,msg)=>{const w=$(id);w.classList.toggle('bad',!!msg);w.querySelector('.err').textContent=msg||'';return !msg;};
+function check(){
+  const digits=$('#mob').value.replace(/\D/g,'');
+  const ok=[
+    setErr('#w-name',$('#name').value.trim()?'':'Add your name'),
+    setErr('#w-mob',digits.length>=10?'':'Add a mobile number'),
+    setErr('#w-what',val('what').length?'':'Pick one'),
+    setErr('#w-goal',val('goal').length?'':'Tick at least one'),
+    setErr('#w-type',val('type').length?'':'Tick at least one (or "Not sure yet")')
+  ];
+  return ok.every(Boolean);
+}
+function params(){
+  const p=new URLSearchParams();
+  p.append('entry.'+E.name,$('#name').value.trim());
+  p.append('entry.'+E.mob,$('#mob').value.trim());
+  if($('#email').value.trim())p.append('entry.'+E.email,$('#email').value.trim());
+  val('what').forEach(v=>p.append('entry.'+E.what,v));
+  val('goal').forEach(v=>p.append('entry.'+E.goal,v));
+  val('type').forEach(v=>p.append('entry.'+E.type,v));
+  if($('#heard').value)p.append('entry.'+E.heard,$('#heard').value);
+  if($('#note').value.trim())p.append('entry.'+E.note,$('#note').value.trim());
+  return p;
+}
+document.querySelectorAll('#form input').forEach(i=>i.addEventListener('change',()=>{if($('#form').dataset.tried)check();}));
+/* "Not sure yet" and specific options don't mix */
+$('#type').addEventListener('change',e=>{const t=e.target;if(!t.checked)return;
+  document.querySelectorAll('input[name=type]').forEach(x=>{if(x!==t&&(t.value==='Not sure yet'||x.value==='Not sure yet'))x.checked=false;});});
+$('#form').addEventListener('submit',async e=>{
+  e.preventDefault();$('#form').dataset.tried=1;$('#formerr').textContent='';
+  if(!check()){const f=document.querySelector('.bad');if(f)f.scrollIntoView({block:'center'});return;}
+  const go=$('#go');go.disabled=true;go.textContent='Sending…';
+  const p=params();
+  try{
+    await fetch(FORM+'formResponse',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:p.toString()});
+    const first=$('#name').value.trim().split(' ')[0];
+    $('#donet').textContent='Thanks '+first+', got it.';
+    $('#enquire').classList.add('sent');
+    $('#enquire').scrollIntoView({block:'center'});
+  }catch(err){
+    p.append('usp','pp_url');
+    $('#formerr').innerHTML='That didn’t send from this page. <a href="'+FORM+'viewform?'+p.toString().replace(/"/g,'%22')+'">Open the form with your answers filled in</a>, or WhatsApp 07733 242630.';
+    go.disabled=false;go.textContent='Send my enquiry';
+  }
+});
+}
+</script>
+</body>
+</html>
